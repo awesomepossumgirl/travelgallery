@@ -49,6 +49,7 @@ const pageCount     = document.getElementById('pageCount');
 const prevBtn       = document.getElementById('prevBtn');
 const nextBtn       = document.getElementById('nextBtn');
 const navItems      = document.querySelectorAll('.nav-item');
+const gallery = document.querySelector('.gallery');
 
 // ------------------------------------------------------------------
 // 3) 렌더링
@@ -107,6 +108,7 @@ function render(){
 // ------------------------------------------------------------------
 // 4) 이벤트
 // ------------------------------------------------------------------
+/*
 navItems.forEach(item => {
   item.addEventListener('click', () => {
     navItems.forEach(el => el.classList.remove('active'));
@@ -114,6 +116,24 @@ navItems.forEach(item => {
     state.country = item.dataset.country;
     state.page = 0;
     render();
+  });
+});
+*/
+
+navItems.forEach(item => {
+  item.addEventListener('click', () => {
+    navItems.forEach(el => el.classList.remove('active'));
+    item.classList.add('active');
+
+    state.country = item.dataset.country;
+    state.page = 0;
+    render();
+
+    // 갤러리로 이동
+    gallery.scrollIntoView({
+      behavior: "smooth",
+      block: "start"
+    });
   });
 });
 
