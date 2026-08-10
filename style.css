@@ -198,10 +198,16 @@ img{ max-width:100%; display:block; }
 }
 
 .gallery-head h2{
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  font-weight: 500;
+  margin:0;
+  /*
   font-family:'Fraunces', serif;
   font-weight:500;
-  font-size:20px;
+  font-size:30px;
   margin:0;
+  */
 }
 
 .gallery-head span{
